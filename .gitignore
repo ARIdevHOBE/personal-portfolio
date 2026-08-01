@@ -1,0 +1,21 @@
+# Windows OS and logs
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.log
+
+# macOS
+.DS_Store
+
+# Python dev servers
+__pycache__/
+
+# Editor directories and files
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.vscode/
